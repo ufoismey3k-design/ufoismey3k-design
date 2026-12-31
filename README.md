@@ -7,7 +7,7 @@
     &nbsp;·&nbsp;
     <a href="https://github.com/ufoismey3k-design?tab=repositories"><strong>全部仓库</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://zhugd.top/"><strong>个人官网</strong></a>
+    <a href="https://zhugd.top/"><strong>项目官网</strong></a>
   </p>
 </div>
 
@@ -69,7 +69,8 @@
 
 ## Connect
 
-- 🌐 个人官网：[zhugd.top](https://zhugd.top/)
+- 🏠 个人站：[zhu.gd](https://zhu.gd/)
+- 🌐 项目官网：[zhugd.top](https://zhugd.top/)
 - 📦 BYD远程：[仓库](https://github.com/ufoismey3k-design/BYDyuancheng-zhu) · [问题反馈](https://github.com/ufoismey3k-design/BYDyuancheng-zhu/issues)
 - 🗂 zhu-crm：[仓库](https://github.com/ufoismey3k-design/zhu-crm)
 
