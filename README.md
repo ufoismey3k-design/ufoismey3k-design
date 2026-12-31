@@ -25,7 +25,7 @@
 
 ## Featured Projects
 
-两个在持续维护的开源项目。
+三个在持续维护的开源项目。
 
 <table>
   <tr>
@@ -53,11 +53,26 @@
       <p><a href="https://github.com/ufoismey3k-design/zhu-crm">源码与文档</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ufoismey3k-design/BYD-sign-zhu">BYD签到自动化 · BYD-sign-zhu</a></h3>
+      <p><strong>每天到点自动签到，别再忘记打卡</strong></p>
+      <p>基于 root + 定时任务的比亚迪 App 每日签到 APK：到点自动拉起 App、点击签到胶囊，用 uiautomator 校验结果；锁屏挂起、解锁补签、失败重试，不联网、不收集数据。</p>
+      <p>
+        <img src="https://img.shields.io/badge/APK-v1.5.0-6A4DF0?style=flat-square&logo=android&logoColor=white" alt="APK 版本" />
+        <img src="https://img.shields.io/github/stars/ufoismey3k-design/BYD-sign-zhu?style=flat-square&label=stars&labelColor=202733&color=6A4DF0" alt="GitHub stars" />
+        <img src="https://img.shields.io/github/license/ufoismey3k-design/BYD-sign-zhu?style=flat-square&label=license&labelColor=202733&color=6DD6B4" alt="开源协议" />
+      </p>
+      <p><sub>Android · Java · root · 定时任务 · uiautomator</sub></p>
+      <p><a href="https://github.com/ufoismey3k-design/BYD-sign-zhu">源码与文档</a> · <a href="https://github.com/ufoismey3k-design/BYD-sign-zhu/releases">下载 APK</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Focus
 
-**方向：** `自托管` · `车联网` · `协议逆向` · `个人数据管理`
+**方向：** `自托管` · `车联网` · `协议逆向` · `个人数据管理` · `自动化`
 
 **常用技术：** `Python` · `PHP` · `Java` · `Android` · `JavaScript` · `MariaDB`
 
@@ -72,6 +87,7 @@
 - 🏠 个人站：[zhu.gd](https://zhu.gd/)
 - 🌐 项目官网：[zhugd.top](https://zhugd.top/)
 - 📦 BYD远程：[仓库](https://github.com/ufoismey3k-design/BYDyuancheng-zhu) · [问题反馈](https://github.com/ufoismey3k-design/BYDyuancheng-zhu/issues)
+- 📅 BYD签到：[仓库](https://github.com/ufoismey3k-design/BYD-sign-zhu)
 - 🗂 zhu-crm：[仓库](https://github.com/ufoismey3k-design/zhu-crm)
 
 ---
