@@ -34,7 +34,7 @@
       <p><strong>把比亚迪控车搬回自己的服务器</strong></p>
       <p>自托管的比亚迪控车服务端 + 轻量安卓客户端：车控中心、实时车况卡片页、蓝牙近场无感解锁；凭据只留在自己主机，APK 零密钥，多设备令牌。</p>
       <p>
-        <img src="https://img.shields.io/badge/APK-v1.0.12-6A4DF0?style=flat-square&logo=android&logoColor=white" alt="APK 版本" />
+        <img src="https://img.shields.io/badge/APK-v1.0.13-6A4DF0?style=flat-square&logo=android&logoColor=white" alt="APK 版本" />
         <img src="https://img.shields.io/github/stars/ufoismey3k-design/BYDyuancheng-zhu?style=flat-square&label=stars&labelColor=202733&color=6A4DF0" alt="GitHub stars" />
         <img src="https://img.shields.io/github/license/ufoismey3k-design/BYDyuancheng-zhu?style=flat-square&label=license&labelColor=202733&color=6DD6B4" alt="开源协议" />
       </p>
